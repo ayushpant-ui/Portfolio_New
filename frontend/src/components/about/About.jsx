@@ -59,7 +59,7 @@ export default function About() {
             I&apos;m Ayush Pant, a passionate Frontend Developer and Backend
             Engineer from Nepal, mastering{" "}
             <span className="font-medium text-(--accent)">
-              backend and system design.
+              Advanced Backend and System Design.
             </span>{" "}
             I enjoy transforming ideas into fast, responsive, and visually
             appealing web applications using modern technologies.

@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Link } from "react-scroll";
-import { FaCode, FaPaintBrush, FaLaptopCode, FaRocket } from "react-icons/fa";
+import { FaCode, FaPaintBrush, FaLaptopCode, FaRocket,FaDatabase,FaProjectDiagram,FaCloudUploadAlt  } from "react-icons/fa";
 
 const services = [
   {
@@ -12,20 +12,28 @@ const services = [
       "Responsive websites using React, Next.js and Tailwind CSS, Backend development with Node.js, Express, NestJS and databases like MySQL and PostgreSQL.",
   },
   {
-    icon: <FaPaintBrush />,
-    title: "UI / UX Design",
-    description: "Modern and user-friendly interfaces designed in Figma.",
-  },
-  {
-    icon: <FaLaptopCode />,
-    title: "React & Next.js",
-    description: "Reusable components with clean and scalable architecture.",
-  },
-  {
-    icon: <FaRocket />,
-    title: "Performance",
-    description: "Fast loading websites optimized for SEO and Core Web Vitals.",
-  },
+    icon: <FaDatabase />,
+    title: "Database Design",
+    description:
+      "Well-structured PostgreSQL and MySQL schemas with Prisma, covering relations, migrations and query optimization.",
+    },
+    {
+      icon: <FaProjectDiagram />,
+      title: "System Design & Architecture",
+      description:
+        "Planning scalable, maintainable systems, from module structure and data flow to separating services as projects grow.",
+    },
+    {
+      icon: <FaCloudUploadAlt />,
+      title: "Deployment & Integrations",
+      description:
+      "Deploying full stack apps and connecting third-party services such as payment gateways and external APIs.",
+    },
+    {
+      icon: <FaLaptopCode />,
+      title: "React & Next.js",
+      description: "Reusable components with clean and scalable architecture.",
+    },
 ];
 
 export default function Services() {

@@ -1,6 +1,43 @@
 const projects = [
+  {
+    id: 1,
+    slug: "ecms",
+    title: "Engineering College Management System",
+    description:
+      "A comprehensive platform for managing engineering college academics and administration.",
+    image: "/",
+    category: "Full Stack",
+    technologies: ["Next.js", "NestJS", "Prisma", "PostgreSQL"],
+    github: "https://github.com/ayushpant-ui/Engineering-College-Management-System-ECMS.git",
+    demo: null,
+    featured: true,
+  
+    details: {
+      status: "In development",
+      role: "Full Stack Developer",
+      overview:
+        "A management platform for the School of Engineering at Far Western University. It brings academics, administration and communication into one system, with a Next.js frontend and a NestJS REST API backed by PostgreSQL through Prisma.",
+      features: [
+        { title: "Authentication", text: "Secure login and access control for the different kinds of users." },
+        { title: "Dashboard", text: "A central overview for each user after signing in." },
+        { title: "Attendance", text: "Tracking and viewing student attendance." },
+        { title: "Results", text: "Publishing and viewing student results." },
+        { title: "Notices", text: "A notice board for college announcements." },
+        { title: "Faculty & Students", text: "Directories and management for faculty and student records." },
+        { title: "Admin Panel", text: "Administrative tools for managing the system's content and users." },
+        { title: "Gallery & Contact", text: "Public pages showcasing the college, with a contact form." },
+        { title: "Light & Dark Themes", text: "A theme switch across the whole interface." },
+      ],
+      stack: [
+        { label: "Frontend", items: ["Next.js", "TypeScript", "Tailwind CSS"] },
+        { label: "Backend", items: ["NestJS", "REST API"] },
+        { label: "Database", items: ["PostgreSQL", "Prisma ORM"] },
+      ],
+      screenshots: [], // ["/projects/ecms-1.png", "/projects/ecms-2.png"]
+    },
+  },
 {
-  id: 1,
+  id: 2,
   slug: "portfolio-website",
   title: "Portfolio Website",
   description:
@@ -35,7 +72,7 @@ const projects = [
   },
 },
 {
-  id: 2,
+  id: 4,
   slug: "ecommerce",
   title: "E-Commerce",
   description:
@@ -69,47 +106,10 @@ const projects = [
   },
 },
   
-{
-  id: 3,
-  slug: "ecms",
-  title: "Engineering College Management System",
-  description:
-    "A comprehensive platform for managing engineering college academics and administration.",
-  image: "/",
-  category: "Full Stack",
-  technologies: ["Next.js", "NestJS", "Prisma", "PostgreSQL"],
-  github: "https://github.com/ayushpant-ui/Engineering-College-Management-System-ECMS.git",
-  demo: null,
-  featured: true,
-
-  details: {
-    status: "In development",
-    role: "Full Stack Developer",
-    overview:
-      "A management platform for the School of Engineering at Far Western University. It brings academics, administration and communication into one system, with a Next.js frontend and a NestJS REST API backed by PostgreSQL through Prisma.",
-    features: [
-      { title: "Authentication", text: "Secure login and access control for the different kinds of users." },
-      { title: "Dashboard", text: "A central overview for each user after signing in." },
-      { title: "Attendance", text: "Tracking and viewing student attendance." },
-      { title: "Results", text: "Publishing and viewing student results." },
-      { title: "Notices", text: "A notice board for college announcements." },
-      { title: "Faculty & Students", text: "Directories and management for faculty and student records." },
-      { title: "Admin Panel", text: "Administrative tools for managing the system's content and users." },
-      { title: "Gallery & Contact", text: "Public pages showcasing the college, with a contact form." },
-      { title: "Light & Dark Themes", text: "A theme switch across the whole interface." },
-    ],
-    stack: [
-      { label: "Frontend", items: ["Next.js", "TypeScript", "Tailwind CSS"] },
-      { label: "Backend", items: ["NestJS", "REST API"] },
-      { label: "Database", items: ["PostgreSQL", "Prisma ORM"] },
-    ],
-    screenshots: [], // ["/projects/ecms-1.png", "/projects/ecms-2.png"]
-  },
-},
 
 // Chat app
 {
-  id: 4,
+  id: 3,
   slug: "chat-application",
   title: "Real-Time Chat Application",
   description:

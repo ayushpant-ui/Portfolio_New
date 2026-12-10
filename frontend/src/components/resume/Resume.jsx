@@ -21,13 +21,6 @@ const resume = [
     description:
       "Building modern responsive websites using React, Next.js, Tailwind CSS, Node.js, Express, NestJS, MySQL and PostgreSQL.",
   },
-  {
-    icon: <FaCertificate />,
-    title: "Web Development",
-    year: "2025",
-    place: "Self Learning (W3Schools & Videos)",
-    description: "Completed responsive web development learning.",
-  },
 ];
 
 export default function Resume() {
