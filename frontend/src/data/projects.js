@@ -36,8 +36,43 @@ const projects = [
       screenshots: [], // ["/projects/ecms-1.png", "/projects/ecms-2.png"]
     },
   },
+  {
+    id: 2,
+    slug: "ai-college-assistant",
+    title: "AI College Assistant",
+    description:
+      "A RAG-powered academic assistant that answers student questions from college documents and integrates with ECMS.",
+    image: "/",
+    category: "AI / Backend",
+    technologies: ["Python", "FastAPI", "LangChain", "FAISS", "Pytest"],
+    github: "https://github.com/ayushpant-ui/AI-College-Assistant",
+    demo: null,
+    featured: true,
+
+    details: {
+      status: "In development",
+      role: "AI & Backend Developer",
+      overview:
+        "An AI assistant for the School of Engineering at Far Western University that retrieves answers from syllabi, notices, and handbooks using Retrieval-Augmented Generation (RAG), built with a FastAPI service layer designed to integrate with the NestJS ECMS backend.",
+      features: [
+        { title: "Document-Grounded Q&A", text: "Answers student questions using retrieved context from college documents with source citations." },
+        { title: "PDF Ingestion & Chunking", text: "Loads and splits academic PDFs into overlapping chunks for indexing." },
+        { title: "Vector Similarity Search", text: "Indexes embeddings in FAISS for fast semantic retrieval." },
+        { title: "Upload & Re-Index Endpoints", text: "Supports uploading new PDFs and rebuilding the knowledge base via REST APIs." },
+        { title: "Grounded Prompting", text: "Restricts responses to retrieved context and falls back to administration guidance when unknown." },
+        { title: "Automated Testing", text: "Includes Pytest coverage for API routes and retrieval behavior." },
+        { title: "ECMS Service Integration", text: "Designed to connect with the NestJS backend and Next.js client for unified student support." },
+      ],
+      stack: [
+        { label: "Backend & API", items: ["Python", "FastAPI", "Uvicorn", "Pydantic"] },
+        { label: "AI & RAG", items: ["LangChain", "FAISS", "PyPDF", "OpenAI Embeddings"] },
+        { label: "Testing & Tooling", items: ["Pytest", "python-dotenv", "Git"] },
+      ],
+      screenshots: [], // ["/projects/ai-college-assistant-1.png", "/projects/ai-college-assistant-2.png"]
+    },
+  },
 {
-  id: 2,
+  id: 3,
   slug: "portfolio-website",
   title: "Portfolio Website",
   description:
@@ -109,7 +144,7 @@ const projects = [
 
 // Chat app
 {
-  id: 3,
+  id: 5,
   slug: "chat-application",
   title: "Real-Time Chat Application",
   description:
@@ -140,5 +175,76 @@ const projects = [
     ],
     screenshots: [],
   },
-}]
+},
+{
+  id: 6, // update ID as needed
+  slug: "iskcon-mahendranagar",
+  title: "ISKCON Mahendranagar Temple Portal",
+  description:
+    "A bilingual temple management and devotee portal for Sri Sri Radha Krishna Mandir featuring daily darshan, events, and online seva donations.",
+  image: "/",
+  category: "Full Stack",
+  technologies: ["Next.js", "NestJS", "Prisma", "PostgreSQL", "Cloudinary"],
+  github: "https://github.com/ayushpant-ui/ISKCON-MAHENDRANAGAR", // add your GitHub repository URL here
+  demo: null,
+  featured: true,
+
+  details: {
+    status: "In development",
+    role: "Full Stack Developer",
+    overview:
+      "A full-stack web application for ISKCON Mahendranagar (Sri Sri Radha Krishna Mandir) that serves both devotees and temple administrators. Built with a Next.js 15+ frontend and a modular NestJS REST API backed by PostgreSQL via Prisma ORM, it supports daily darshan galleries, festival management, bilingual English/Nepali switching, and online seva donations via eSewa ePay v2.",
+    features: [
+      {
+        title: "Authentication & RBAC",
+        text: "Secure admin authentication using JWT HttpOnly cookies and role-based access control.",
+      },
+      {
+        title: "Daily Darshan",
+        text: "Publishing and browsing daily temple darshan photos backed by Cloudinary media storage.",
+      },
+      {
+        title: "Festivals & Events",
+        text: "Event management with main poster banners, multi-photo galleries, category filters, and detail modals.",
+      },
+      {
+        title: "Seva & Donations (eSewa)",
+        text: "Integrated eSewa ePay v2 payment gateway with HMAC-SHA256 signed initiation and server-side verification.",
+      },
+      {
+        title: "Admin Donations Panel",
+        text: "KPI summary cards, search/status filters, receipt inspection, manual verification, and CSV export.",
+      },
+      {
+        title: "Bilingual Support (EN / NP)",
+        text: "Instant English and Nepali switching in the navbar with automatic Devanagari font swapping via Noto Sans Devanagari.",
+      },
+      {
+        title: "Modular Backend Architecture",
+        text: "Structured NestJS modules with dedicated payment provider services (eSewa, Khalti, and Bank/QR ready).",
+      },
+      {
+        title: "Responsive UI & Theme",
+        text: "Custom warm ivory, sand, and saffron temple design system built with Tailwind CSS v4 and shadcn/ui.",
+      },
+    ],
+    stack: [
+      {
+        label: "Frontend",
+        items: ["Next.js", "TypeScript", "Tailwind CSS v4", "shadcn/ui"],
+      },
+      {
+        label: "Backend",
+        items: ["NestJS", "REST API", "eSewa ePay v2", "Cloudinary"],
+      },
+      {
+        label: "Database",
+        items: ["PostgreSQL", "Prisma ORM"],
+      },
+    ],
+    screenshots: [], // ["/projects/iskcon-1.png", "/projects/iskcon-2.png"]
+  },
+},
+
+];
 export default projects;

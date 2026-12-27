@@ -19,6 +19,7 @@ import { SiTypescript, SiExpress, SiMysql, SiPrisma, SiNestjs } from "react-icon
 import { FaDocker } from "react-icons/fa";
 import { SiKubernetes } from "react-icons/si";
 import { AiOutlineKubernetes } from "react-icons/ai"
+import { SiFastapi } from "react-icons/si"
 
 const categories = [
   {title:"Programming Languages",
@@ -44,6 +45,7 @@ const categories = [
       { name: "Node.js", icon: <FaNodeJs />, color: "text-green-500" },
       { name: "Express", icon: <SiExpress />, color: "text-gray-300" },
       { name: "NestJS", icon: <SiNestjs />, color: "text-red-500" },
+      { name: "FastAPI", icon: <SiFastapi />, color: "text-blue-500" },
       { name: "PostgreSQL", icon: <BiLogoPostgresql />, color: "text-sky-500" },
       { name: "MySQL", icon: <SiMysql />, color: "text-blue-500" },
       { name: "MongoDB", icon: <DiMongodb />, color: "text-green-500" },
